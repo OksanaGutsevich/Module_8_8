@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: hsl(182, 41%, 73%);
+  padding: 20px;
+}
+
+.controls {
+  margin: 20px 0;
+}
+.load-btn,
+.clean-btn {
+  padding: 10px 15px;
+  margin-right: 10px;
+  background-color: hsl(200, 49%, 90%);
+  color: rgb(12, 0, 0);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.load-btn:hover {
+  background-color: hsl(212, 68%, 76%);
+}
+.clean-btn:hover {
+  background-color: hsl(212, 68%, 76%);
+}
+.loading {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  font-family: Arial, sans-serif;
+  margin: auto 0;
+  animation: fadeInOut 1.5s ease-in-out infinite;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.7;
+  }
+}
+#posts-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px;
+}
+.post {
+  flex: 0 0 calc(20% - 15px);
+  max-width: 200px;
+  text-align: center;
+  margin: auto;
+}
+.post img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.error-message {
+  color: red;
+  font-style: italic;
+  text-align: center;
+  width: 100%;
+}
